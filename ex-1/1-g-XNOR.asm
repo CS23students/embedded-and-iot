@@ -1,0 +1,6 @@
+ORG 00H
+MOV A, #55H
+XRL A, #0F0H
+CPL A
+MOV R4, A
+SJMP $

@@ -1,0 +1,5 @@
+ORG 00H
+MOV A, #55H
+ANL A, #0F0H
+MOV R0, A
+SJMP $
